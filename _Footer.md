@@ -1,0 +1,1 @@
+Content is available under [GPL v3 or any later version](https://github.com/apple502j/scratchapi2/blob/master/LICENSE). (C) 2018 apple502j
